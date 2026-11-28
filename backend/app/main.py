@@ -1,6 +1,7 @@
-﻿import json
+import json
 import re
 import sqlite3
+import os
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
@@ -13,7 +14,8 @@ from pydantic import BaseModel, Field
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
 DATA_DIR.mkdir(exist_ok=True)
-DB_PATH = DATA_DIR / "fraudshield.db"
+DB_PATH = Path(os.getenv("DB_PATH", str(DATA_DIR / "fraudshield.db")))
+DB_PATH.parent.mkdir(parents=True, exist_ok=True)
 
 app = FastAPI(
     title="FraudShield AI",
@@ -23,7 +25,7 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_origins=[origin.strip() for origin in os.getenv("CORS_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173").split(",") if origin.strip()],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
