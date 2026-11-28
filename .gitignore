@@ -1,0 +1,33 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local database and runtime data
+backend/data/*.db
+backend/data/*.sqlite
+backend/data/*.sqlite3
+
+# Node
+node_modules/
+dist/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*secret*
+*credential*
+
+# Backups and temporary files
+backups/
+frontend-backup-*/
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
