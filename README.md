@@ -1,209 +1,208 @@
-# FraudShield AI — ScamTrace Intelligence
+# 🛡️ FraudShield AI — ScamTrace Intelligence
 
 <p align="center">
-  <img src="docs/images/01-fraudshield-ai-cover.png" alt="FraudShield AI — ScamTrace Intelligence cover" width="100%">
+  <img src="docs/images/01-fraudshield-ai-cover.png" alt="FraudShield AI Cover" width="100%">
 </p>
 
 <p align="center">
-  <strong>Think before you click. Stay alert. Stay protected.</strong>
+  <strong>🔍 Think Before You Click. Stay Alert. Stay Protected.</strong>
 </p>
 
 <p align="center">
-  An intelligent security analysis platform for identifying suspicious messages, inspecting URLs, assessing potential digital threats, and exploring connected indicators.
+  <a href="https://fraud-shield-ai-liard.vercel.app">
+    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Visit_Application-16A34A?style=for-the-badge" alt="Live Demo">
+  </a>
+  <a href="https://github.com/snehassneha4578-collab/FraudShield-AI">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://fraud-shield-ai-liard.vercel.app"><strong>Live Application</strong></a> ·
-  <a href="https://fraudshield-ai-q6v5.onrender.com/health"><strong>Backend Health</strong></a> ·
-  <a href="https://github.com/snehassneha4578-collab/FraudShield-AI"><strong>GitHub Repository</strong></a>
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black">
+  <img src="https://img.shields.io/badge/TypeScript-Enabled-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+  <img src="https://img.shields.io/badge/Database-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
+  <img src="https://img.shields.io/badge/Deployment-Vercel-black?style=flat-square&logo=vercel">
+  <img src="https://img.shields.io/badge/Backend-Render-46E3B7?style=flat-square&logo=render&logoColor=black">
 </p>
 
 ---
 
-## Introduction
+## 🌐 Introduction
 
-Online scams, phishing messages, suspicious links, and digital impersonation continue to create risks for individuals and organizations. Fraudulent messages often use urgency, misleading account warnings, and requests for sensitive information to manipulate users.
+**FraudShield AI — ScamTrace Intelligence** is a web-based security analysis platform designed to help users identify suspicious messages, inspect potentially dangerous URLs, and understand digital threats.
 
-**FraudShield AI — ScamTrace Intelligence** is a web-based security analysis platform designed to help users examine suspicious messages and URLs before interacting with them.
+Online scams and phishing attempts frequently use urgency, misleading account warnings, impersonation, and requests for sensitive information.
 
-The application analyzes submitted content using a transparent rule-based detection baseline, assigns a risk score, identifies potential warning indicators, and presents recommendations to help users make safer decisions.
+FraudShield AI helps users think before they click by analyzing submitted content, assigning risk scores, identifying warning indicators, and providing actionable security recommendations.
 
-## Project Overview
+## ✨ Project Overview
 
-FraudShield AI combines a React-based frontend with a Python FastAPI backend to provide an interactive security analysis experience.
+FraudShield AI combines a modern React frontend with a Python FastAPI backend to deliver an interactive threat-analysis experience.
 
-Users can:
-
-- Analyze suspicious text messages.
-- Inspect URLs and identify associated domains.
-- Receive automated risk scores and classifications.
-- Review detection findings and extracted indicators.
-- View previous analyses through Scan History.
-- Monitor scan statistics through the Overview dashboard.
-- Explore indicators and their co-occurrence through ScamTrace Intelligence.
-
-The platform is designed to make basic threat assessment understandable through clear results and an accessible interface.
-
-## Live Application
-
-| Component | Link |
+| Feature | Description |
 |---|---|
-| Frontend application | https://fraud-shield-ai-liard.vercel.app |
-| Backend API | https://fraudshield-ai-q6v5.onrender.com |
-| API health endpoint | https://fraudshield-ai-q6v5.onrender.com/health |
-| GitHub repository | https://github.com/snehassneha4578-collab/FraudShield-AI |
+| 🔍 Message Scanner | Identifies suspicious language and warning patterns |
+| 🔗 URL Inspector | Analyzes submitted URLs and extracts domains |
+| ⚠️ Risk Assessment | Provides risk scores and threat classifications |
+| 🧩 Indicator Extraction | Identifies relevant domains and indicators |
+| 📊 Security Dashboard | Displays scan statistics and recent activity |
+| 🕘 Scan History | Maintains a view of previously submitted analyses |
+| 🕸️ ScamTrace Intelligence | Visualizes indicator co-occurrence |
 
-**Deployment architecture**
-
-- Frontend: Vercel
-- Backend: Render
-- Database: SQLite
-
-## Dashboard Overview
-
-The Overview dashboard provides a summary of recorded security analyses, including total scans, average risk score, suspicious activity, and high-risk detections.
+## 🚀 Live Application
 
 <p align="center">
-  <img src="docs/images/02-dashboard-overview.png" alt="FraudShield AI live dashboard showing total scans, average risk, suspicious scans and high-risk scans" width="100%">
+  <a href="https://fraud-shield-ai-liard.vercel.app">
+    <img src="https://img.shields.io/badge/OPEN_LIVE_APPLICATION-FraudShield_AI-16A34A?style=for-the-badge&logo=vercel&logoColor=white">
+  </a>
 </p>
 
-**Verified dashboard example at the time of capture:**
+| Component | Live URL |
+|---|---|
+| 🌐 Frontend | https://fraud-shield-ai-liard.vercel.app |
+| ⚙️ Backend API | https://fraudshield-ai-q6v5.onrender.com |
+| 💚 API Health | https://fraudshield-ai-q6v5.onrender.com/health |
+| 💻 GitHub | https://github.com/snehassneha4578-collab/FraudShield-AI |
 
-| Metric | Value |
+## 📊 Dashboard Overview
+
+The Overview dashboard gives users a quick picture of recorded security analyses, including total scans, average risk, suspicious activity, and high-risk detections.
+
+<p align="center">
+  <img src="docs/images/02-dashboard-overview.png" alt="FraudShield AI live dashboard" width="100%">
+  <br>
+  <em>Live application — Overview dashboard</em>
+</p>
+
+### Verified Dashboard Snapshot
+
+| 📈 Metric | Result |
 |---|---:|
-| Total scans | 2 |
-| Average risk score | 42.5 / 100 |
-| Suspicious | 1 |
-| High Risk | 1 |
+| Total Scans | **2** |
+| Average Risk | **42.5 / 100** |
+| Suspicious | **1** |
+| High Risk | **1** |
 
-The dashboard also displays the latest analysis result and recent activity.
+These are the verified demonstration values at the time of capture, not permanent project-wide statistics.
 
-These figures represent the recorded demonstration data at the time of capture, not permanent or continuously updated project statistics.
+## 🔐 Core Features
 
-## Key Features
+### 1. 🔍 Security Scanner
 
-### 1. Security Scanner
-
-Analyze suspicious messages and URLs through separate scanning modes.
+Analyze suspicious text messages and URLs using dedicated scanning modes.
 
 <p align="center">
-  <img src="docs/images/03-security-scanner.png" alt="FraudShield AI security scanner interface" width="100%">
+  <img src="docs/images/03-security-scanner.png" alt="Security Scanner interface" width="100%">
 </p>
 
-**Message analysis**
-- Examines submitted text for suspicious language and warning patterns.
-- Detects urgency and time-pressure indicators.
-- Identifies references to sensitive information such as OTPs.
-- Highlights requests to verify accounts or follow links.
+**Message Analysis**
+- Detects urgency and time-pressure language.
+- Identifies references to OTPs and sensitive information.
+- Highlights suspicious account-verification requests.
+- Finds potentially concerning links.
 
-**URL analysis**
+**URL Analysis**
 - Inspects submitted URLs.
-- Extracts domain indicators.
-- Evaluates suspicious patterns using the current detection baseline.
-- Provides a risk assessment and recommended next steps.
+- Extracts domain information.
+- Evaluates patterns using the current detection baseline.
+- Displays a risk score and recommended next steps.
 
-### 2. ScamTrace Intelligence
+### 2. 🕸️ ScamTrace Intelligence
 
-ScamTrace Intelligence provides an indicator-focused view of analyzed content.
-
-<p align="center">
-  <img src="docs/images/04-scamtrace-intelligence.png" alt="ScamTrace Intelligence indicator analysis and relationship graph" width="100%">
-</p>
-
-The intelligence view helps users explore extracted indicators, including domains, and examine relationships based on indicators appearing together across submitted scans.
-
-**Important:** A displayed relationship represents co-occurrence in submitted data. It does not establish that two indicators belong to the same criminal organization or prove malicious activity.
-
-### 3. Scan History
-
-Review previously submitted analyses in one place.
+Explore extracted indicators and relationships between indicators appearing together in submitted scans.
 
 <p align="center">
-  <img src="docs/images/05-scan-history.png" alt="FraudShield AI scan history with scan types, risk scores, classifications and dates" width="100%">
+  <img src="docs/images/04-scamtrace-intelligence.png" alt="ScamTrace Intelligence graph" width="100%">
 </p>
 
-The history view displays:
+**Capabilities**
+- Indicator extraction.
+- Domain-focused intelligence.
+- Co-occurrence visualization.
+- Scan-based indicator exploration.
+
+> **Important:** Co-occurrence represents indicators appearing together in submitted data. It does not prove criminal association or establish malicious activity.
+
+### 3. 🕘 Scan History
+
+Review previously submitted security analyses.
+
+<p align="center">
+  <img src="docs/images/05-scan-history.png" alt="Scan History interface" width="100%">
+</p>
+
+History displays:
 - Scan identifier
-- Analysis type (message or URL)
+- Analysis type
 - Risk score
 - Classification
 - Date and time
 
-This allows users to review previous assessments and compare results.
+This helps users review and compare previous results.
 
-## System Architecture
-
-The project uses a frontend-backend architecture. The React application communicates with the FastAPI backend through HTTP API requests. The backend performs analysis, stores scan records in SQLite, and provides dashboard, history, and intelligence data.
+## 🏗️ System Architecture
 
 <p align="center">
-  <img src="docs/images/06-system-architecture.png" alt="FraudShield AI frontend, backend API and database system architecture" width="100%">
+  <img src="docs/images/06-system-architecture.png" alt="FraudShield AI system architecture" width="100%">
 </p>
 
-**Architecture components**
+### Architecture Components
 
 | Layer | Technology | Responsibility |
 |---|---|---|
-| Frontend | React, TypeScript, Vite | User interface and analysis workflows |
-| Backend | Python, FastAPI | API handling and threat analysis |
-| Validation | Pydantic | Request data validation |
-| Database | SQLite | Scan record storage |
-| Deployment | Vercel and Render | Frontend and backend hosting |
+| 🎨 Frontend | React, TypeScript, Vite | User interface |
+| ⚙️ Backend | Python, FastAPI | API and analysis logic |
+| 📋 Validation | Pydantic | Request validation |
+| 🗄️ Database | SQLite | Scan record storage |
+| ☁️ Frontend Hosting | Vercel | Application deployment |
+| ☁️ Backend Hosting | Render | API deployment |
 
-## Threat Detection Workflow
-
-The application follows a straightforward analysis workflow.
+## 🔄 Threat Detection Workflow
 
 <p align="center">
-  <img src="docs/images/07-threat-detection-workflow.png" alt="FraudShield AI threat detection and analysis workflow" width="100%">
+  <img src="docs/images/07-threat-detection-workflow.png" alt="Threat detection workflow" width="100%">
 </p>
 
-1. The user selects message analysis or URL inspection.
-2. The submitted content is sent to the backend API.
-3. The backend validates the request.
-4. The detection logic evaluates the submitted content.
-5. A risk score, classification, findings, and indicators are generated.
-6. The analysis is stored in the SQLite database.
-7. The result is returned to the frontend.
-8. Dashboard, history, and intelligence views display the available information.
+1. 👤 User submits a suspicious message or URL.
+2. 📡 Frontend sends the request to the backend.
+3. ✅ Backend validates the submitted content.
+4. 🔍 Detection logic evaluates suspicious patterns.
+5. 📊 Risk score, classification, findings, and indicators are generated.
+6. 🗄️ Analysis is stored in SQLite.
+7. 📱 Results are returned to the frontend.
+8. 📈 Dashboard, history, and intelligence views display available information.
 
-## Risk Assessment
+## ⚖️ Risk Assessment
 
-The current implementation uses a transparent rule-based baseline.
+The current application uses a **transparent rule-based detection baseline**.
 
-The analysis produces:
-- A numerical risk score.
-- A classification such as Safe, Suspicious, or Potentially Fraudulent.
+Each analysis can return:
+
+- Numerical risk score.
+- Safe, Suspicious, or Potentially Fraudulent classification.
 - Detection findings.
-- Extracted indicators where available.
+- Extracted indicators.
 - Recommended next steps.
 
-Risk assessments are automated guidance and should not be treated as definitive proof that a message or website is safe or malicious.
+The detection engine is currently rule-based, not a trained machine-learning model. Results are automated guidance and may produce false positives or false negatives. A Safe classification does not guarantee that content is trustworthy.
 
-**The current detection engine is rule-based; it is not a trained machine-learning model.**
+## 🧰 Technology Stack
 
-## Technology Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,vite,python,fastapi,sqlite,git,github" alt="Technology stack icons">
+</p>
 
-**Frontend**
-- React
-- TypeScript
-- Vite
-- CSS
+| Category | Technologies |
+|---|---|
+| Frontend | React, TypeScript, Vite, CSS |
+| Backend | Python, FastAPI, Uvicorn |
+| Validation | Pydantic |
+| Database | SQLite |
+| Version Control | Git, GitHub |
+| Deployment | Vercel, Render |
 
-**Backend**
-- Python
-- FastAPI
-- Uvicorn
-- Pydantic
-
-**Database**
-- SQLite
-
-**Deployment**
-- Vercel
-- Render
-- GitHub
-
-## Project Structure
+## 📂 Project Structure
 
 ```text
 FraudShield-AI/
@@ -235,7 +234,7 @@ FraudShield-AI/
 └── README.md
 ```
 
-## Getting Started
+## ⚡ Getting Started
 
 ### Prerequisites
 
@@ -243,16 +242,14 @@ FraudShield-AI/
 - Node.js and npm
 - Git
 
-### 1. Clone the repository
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/snehassneha4578-collab/FraudShield-AI.git
 cd FraudShield-AI
 ```
 
-### 2. Start the backend
-
-Open a terminal:
+### 2. Run Backend
 
 ```powershell
 cd backend
@@ -265,19 +262,13 @@ pip install -r requirements.txt
 uvicorn app.main:app --reload
 ```
 
-The backend will be available at:
+Backend:
 
 ```text
 http://127.0.0.1:8000
 ```
 
-API health check:
-
-```text
-http://127.0.0.1:8000/health
-```
-
-### 3. Start the frontend
+### 3. Run Frontend
 
 Open another terminal:
 
@@ -288,84 +279,83 @@ npm install
 npm run dev
 ```
 
-The Vite development server will display its local URL, usually:
+Frontend:
 
 ```text
 http://localhost:5173
 ```
 
-The local frontend uses the backend at `http://127.0.0.1:8000` by default.
+The local frontend uses `http://127.0.0.1:8000` as its default backend URL.
 
-## API Endpoints
+## 🔌 API Endpoints
 
-| Method | Endpoint | Description |
+| Method | Endpoint | Purpose |
 |---|---|---|
-| GET | `/health` | Backend health check |
-| POST | `/api/analyze/message` | Analyze a text message |
-| POST | `/api/analyze/url` | Analyze a URL |
-| GET | `/api/dashboard` | Retrieve dashboard metrics |
-| GET | `/api/history` | Retrieve scan history |
-| GET | `/api/intelligence/graph` | Retrieve indicator intelligence data |
+| GET | `/health` | Backend health |
+| POST | `/api/analyze/message` | Message analysis |
+| POST | `/api/analyze/url` | URL analysis |
+| GET | `/api/dashboard` | Dashboard statistics |
+| GET | `/api/history` | Scan history |
+| GET | `/api/intelligence/graph` | Indicator graph data |
 
-## Deployment Configuration
+## ☁️ Deployment Configuration
 
-The deployed frontend communicates with the Render backend through the environment variable:
+**Frontend environment variable**
 
 ```text
 VITE_API_BASE_URL=https://fraudshield-ai-q6v5.onrender.com
 ```
 
-The backend uses the following environment variables:
+**Backend environment variables**
 
 ```text
 CORS_ORIGINS
 DB_PATH
 ```
 
-`CORS_ORIGINS` specifies the allowed frontend origins. `DB_PATH` optionally specifies the SQLite database location.
+- `CORS_ORIGINS` configures allowed frontend origins.
+- `DB_PATH` optionally specifies the SQLite database path.
 
-The deployed backend is hosted on Render's free service. Free instances may spin down after inactivity, resulting in a delay on the first request.
+**Hosting**
+- Frontend: Vercel
+- Backend: Render
 
-**Storage note:** SQLite data on an ephemeral Render filesystem may not persist across instance replacements or redeployments. Persistent storage should be configured before relying on the deployed service for long-term records.
+**Storage consideration:** The current Render deployment uses SQLite. Data stored on an ephemeral filesystem may be lost when an instance is replaced or redeployed. Persistent storage or a managed database is recommended for long-term production use. Free Render instances may also spin down after inactivity, delaying the first request.
 
-## Current Scope and Limitations
+## 🔮 Future Enhancements
 
-- Detection is based on transparent rules and patterns, not a trained ML model.
-- Automated risk scores are indicative and may produce false positives or false negatives.
-- A Safe classification is not a guarantee that a URL or message is trustworthy.
-- Indicator co-occurrence does not prove a real-world relationship.
-- The current deployment uses SQLite, with persistence limitations on ephemeral hosting.
-- Users should independently verify suspicious requests through official channels and never share OTPs, passwords, or other sensitive information.
+- 🤖 Integration of trained machine-learning models.
+- 🌍 Trusted external threat-intelligence integration.
+- 🎯 Improved phishing and URL reputation analysis.
+- 🗄️ Persistent production database.
+- 📊 Advanced security analytics and reporting.
+- 🕸️ Enhanced indicator correlation and investigation.
 
-## Future Improvements
+## ⚠️ Security Disclaimer
 
-- Expand threat detection patterns and analysis coverage.
-- Integrate trusted threat-intelligence sources.
-- Evaluate and introduce trained machine-learning models.
-- Improve URL reputation and phishing detection.
-- Add persistent production database storage.
-- Enhance indicator correlation and investigation capabilities.
-- Add richer reporting and security analytics.
+FraudShield AI is an assistance tool for preliminary security analysis. It does not replace professional cybersecurity investigation, antivirus software, or official verification.
 
-## Screenshots and Documentation
+Never share passwords, OTPs, banking credentials, or sensitive personal information in response to suspicious messages. Verify requests through official channels.
 
-The `docs/images/` directory contains the application screenshots, architecture illustration, and workflow illustration used throughout this README.
-
-The images are arranged in numerical order to keep the project documentation organized and easy to maintain.
-
-## Project Preview
+## 🖼️ Project Preview
 
 <p align="center">
-  <img src="docs/images/08-fraudshield-ai-footer.png" alt="FraudShield AI project closing visual" width="100%">
+  <img src="docs/images/08-fraudshield-ai-footer.png" alt="FraudShield AI closing visual" width="100%">
 </p>
 
 <p align="center">
-  <strong>FraudShield AI — ScamTrace Intelligence</strong><br>
-  Stay alert. Stay protected.
+  <strong>🛡️ FraudShield AI — ScamTrace Intelligence</strong>
+  <br>
+  <em>Think before you click. Stay alert. Stay protected.</em>
+</p>
+
+<p align="center">
+  <a href="https://fraud-shield-ai-liard.vercel.app">🚀 Live Demo</a> ·
+  <a href="https://github.com/snehassneha4578-collab/FraudShield-AI">⭐ GitHub Repository</a>
 </p>
 
 ---
 
 <p align="center">
-  Built to encourage safer digital interactions.
+  <sub>Built to encourage safer digital interactions.</sub>
 </p>
