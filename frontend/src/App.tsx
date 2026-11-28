@@ -158,6 +158,8 @@ function App() {
   const total = dashboard.total_scans ?? history.length
   const average = dashboard.average_risk_score ?? 0
   const distribution = dashboard.classification_distribution ?? {}
+  const suspicious = (distribution.Suspicious ?? 0) +
+    (distribution['Potentially Fraudulent'] ?? 0)
 
   const navItems: { id: Page; icon: string; label: string }[] = [
     { id: 'overview', icon: '▦', label: 'Overview' },
@@ -236,7 +238,7 @@ function App() {
               <section className="stats-grid">
                 <StatCard icon="⌕" label="TOTAL SCANS" value={total} detail="Recorded analyses" />
                 <StatCard icon="◈" label="AVERAGE RISK" value={`${Number(average).toFixed(1)} / 100`} detail="Across recorded scans" />
-                <StatCard icon="⚑" label="SUSPICIOUS" value={distribution.Suspicious ?? 0} detail="Flagged for review" />
+                <StatCard icon="⚑" label="SUSPICIOUS" value={suspicious} detail="Flagged for review" />
                 <StatCard icon="⛨" label="HIGH RISK" value={distribution['Potentially Fraudulent'] ?? 0} detail="Potentially fraudulent" />
               </section>
 

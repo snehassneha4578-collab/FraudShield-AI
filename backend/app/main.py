@@ -348,8 +348,17 @@ def get_history(limit: int = 50):
 
     with get_connection() as connection:
         rows = connection.execute("""
-            SELECT id, scan_type, original_input, risk_score,
-                   classification, created_at
+            SELECT id,
+                   CASE
+                       WHEN scan_type = 'message'
+                            AND (
+                                lower(trim(original_input)) LIKE 'http://%'
+                                OR lower(trim(original_input)) LIKE 'https://%'
+                            )
+                       THEN 'url'
+                       ELSE scan_type
+                   END AS scan_type,
+                   original_input, risk_score, classification, created_at
             FROM scans
             ORDER BY id DESC
             LIMIT ?
@@ -438,4 +447,3 @@ def get_intelligence_graph():
         "edges": edges,
         "note": "Relationships indicate co-occurrence in submitted scans, not confirmed criminal links."
     }
-
